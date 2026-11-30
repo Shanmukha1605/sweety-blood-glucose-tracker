@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+!.env.docker.example
+
+# Build output
+dist/
+coverage/
+
+# Docker local environment
+.env.docker
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db

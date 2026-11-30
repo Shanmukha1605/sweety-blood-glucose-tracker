@@ -1,0 +1,107 @@
+
+@baseUrl = http://localhost:5000
+@token = YOUR_JWT_TOKEN
+
+### Get all readings
+GET {{baseUrl}}/api/readings
+Authorization: Bearer YOUR_JWT_TOKEN
+
+### Add after breakfast
+POST {{baseUrl}}/api/readings
+Authorization: Bearer YOUR_JWT_TOKEN
+Content-Type: application/json
+
+{
+  "reading_date": "2026-11-29",
+  "time_slot": "after_breakfast",
+  "value": 145
+}
+
+### Add after lunch
+POST {{baseUrl}}/api/readings
+Authorization: Bearer YOUR_JWT_TOKEN
+Content-Type: application/json
+
+{
+  "reading_date": "2026-11-29",
+  "time_slot": "after_lunch",
+  "value": 135
+}
+
+### Add after dinner
+POST {{baseUrl}}/api/readings
+Authorization: Bearer YOUR_JWT_TOKEN
+Content-Type: application/json
+
+{
+  "reading_date": "2026-11-29",
+  "time_slot": "after_dinner",
+  "value": 125
+}
+
+### Get all readings again
+GET {{baseUrl}}/api/readings
+Authorization: Bearer YOUR_JWT_TOKEN
+
+### Attempt fifth reading on the same day
+POST {{baseUrl}}/api/readings
+Authorization: Bearer YOUR_JWT_TOKEN
+Content-Type: application/json
+
+{
+  "reading_date": "2026-11-29",
+  "time_slot": "morning",
+  "value": 120
+}
+
+### Add reading for another date
+POST {{baseUrl}}/api/readings
+Authorization: Bearer YOUR_JWT_TOKEN
+Content-Type: application/json
+
+{
+  "reading_date": "2026-11-28",
+  "time_slot": "morning",
+  "value": 105
+}
+### Get reading by ID
+GET {{baseUrl}}/api/readings/5
+Authorization: Bearer YOUR_JWT_TOKEN
+### Update reading
+PUT {{baseUrl}}/api/readings/5
+Authorization: Bearer YOUR_JWT_TOKEN
+Content-Type: application/json
+
+{
+  "reading_date": "2026-11-28",
+  "time_slot": "morning",
+  "value": 115
+}
+
+### Verify updated reading
+GET {{baseUrl}}/api/readings/5
+Authorization: Bearer YOUR_JWT_TOKEN
+
+### Delete reading
+DELETE {{baseUrl}}/api/readings/5
+Authorization: Bearer YOUR_JWT_TOKEN
+
+### Verify deleted reading
+GET {{baseUrl}}/api/readings/5
+Authorization: Bearer YOUR_JWT_TOKEN
+
+### Daily report
+GET {{baseUrl}}/api/reports/daily?date=2026-11-29
+Authorization: Bearer YOUR_JWT_TOKEN
+
+### Month-to-date report
+GET {{baseUrl}}/api/reports/month-to-date?date=2026-11-29
+Authorization: Bearer YOUR_JWT_TOKEN
+
+### Previous month report
+GET {{baseUrl}}/api/reports/previous-month
+Authorization: Bearer YOUR_JWT_TOKEN
+
+### Future date report
+GET {{baseUrl}}/api/reports/daily?date=2026-11-30
+Authorization: Bearer YOUR_JWT_TOKEN

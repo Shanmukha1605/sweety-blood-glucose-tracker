@@ -1,0 +1,366 @@
+
+/* --------------------------------------------------
+   DOCTOR PATIENT DETAILS
+-------------------------------------------------- */
+
+.doctor-patient-link {
+  color: inherit;
+  text-decoration: none;
+  transition: background 0.18s ease;
+}
+
+.doctor-patient-link:hover {
+  background: #fff8fa;
+}
+
+.doctor-patient-chevron {
+  flex-shrink: 0;
+  color: #a0a8b6;
+  transition: transform 0.18s ease;
+}
+
+.doctor-patient-link:hover .doctor-patient-chevron {
+  color: #bd477d;
+  transform: translateX(3px);
+}
+
+.doctor-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+  color: #737e91;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.doctor-back-link:hover {
+  color: #bd477d;
+}
+
+.doctor-patient-welcome {
+  margin-bottom: 18px;
+}
+
+.doctor-patient-tabs {
+  display: flex;
+  gap: 9px;
+  padding: 5px;
+  margin-bottom: 18px;
+  background: #edf0f6;
+  border-radius: 12px;
+}
+
+.doctor-patient-tabs button {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex: 1;
+  padding: 0 15px;
+  color: #788397;
+  background: transparent;
+  border: 0;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: color 0.18s ease, background 0.18s ease;
+}
+
+.doctor-patient-tabs button.active {
+  color: #bd477d;
+  background: #fff;
+  box-shadow: 0 2px 7px rgba(34, 45, 67, 0.06);
+}
+
+.doctor-patient-tabs button:hover:not(.active) {
+  color: #bd477d;
+}
+
+.doctor-detail-loading,
+.doctor-detail-error {
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.doctor-detail-loading p,
+.doctor-detail-error p {
+  max-width: 450px;
+  color: #929bad;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.doctor-detail-error h2 {
+  margin: 4px 0;
+  color: #263247;
+  font-size: 19px;
+}
+
+.doctor-back-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 14px;
+  margin-top: 12px;
+  color: #bd477d;
+  background: #fff0f5;
+  border-radius: 9px;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.doctor-back-button:hover {
+  background: #ffe5ee;
+}
+
+.doctor-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #edf0f5;
+  border-radius: 10px;
+}
+
+.doctor-readings-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.doctor-readings-table th {
+  padding: 13px 15px;
+  color: #818b9e;
+  background: #f8f9fc;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.25px;
+  white-space: nowrap;
+}
+
+.doctor-readings-table td {
+  padding: 14px 15px;
+  color: #566176;
+  border-bottom: 1px solid #f0f2f6;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.doctor-readings-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.doctor-readings-table tbody tr:hover {
+  background: #fffafd;
+}
+
+.doctor-glucose-value {
+  color: #bd477d;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.doctor-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding-top: 17px;
+}
+
+.doctor-pagination > span {
+  color: #929bad;
+  font-size: 10px;
+}
+
+.doctor-pagination > div {
+  display: flex;
+  gap: 7px;
+}
+
+.doctor-pagination button {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  color: #687489;
+  background: #f6f7fa;
+  border: 1px solid #e9edf4;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.doctor-pagination button:hover:not(:disabled) {
+  color: #bd477d;
+  background: #fff0f5;
+  border-color: #f2d6e1;
+}
+
+.doctor-pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.doctor-report-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 13px;
+  padding: 17px;
+  margin-bottom: 20px;
+  background: #fafbfe;
+  border: 1px solid #edf0f5;
+  border-radius: 11px;
+}
+
+.doctor-report-controls select {
+  width: 100%;
+  min-height: 45px;
+  padding: 0 12px;
+  color: #263247;
+  background: #fff;
+  border: 1px solid #e2e7ef;
+  border-radius: 9px;
+  outline: none;
+  font: inherit;
+  font-size: 12px;
+}
+
+.doctor-report-controls select:focus {
+  border-color: #d66a94;
+  box-shadow: 0 0 0 3px rgba(214, 106, 148, 0.11);
+}
+
+.doctor-report-period {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 13px;
+  margin-bottom: 15px;
+  color: #7f899b;
+  background: #fafbfe;
+  border-radius: 9px;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.doctor-report-period svg {
+  color: #bd477d;
+}
+
+.doctor-report-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 11px;
+  margin-bottom: 23px;
+}
+
+.doctor-report-stats article {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 17px 14px;
+  background: #fbf9fc;
+  border: 1px solid #f0eaf0;
+  border-radius: 11px;
+}
+
+.doctor-report-stats article span {
+  color: #8993a4;
+  font-size: 10px;
+  font-weight: 650;
+}
+
+.doctor-report-stats article strong {
+  overflow-wrap: anywhere;
+  color: #293449;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.doctor-report-stats article strong small {
+  color: #929bad;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.doctor-report-readings h3 {
+  margin: 0 0 12px;
+  color: #344055;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.doctor-report-empty {
+  padding: 17px;
+  color: #929bad;
+  background: #fafbfe;
+  border: 1px dashed #e5e9f0;
+  border-radius: 9px;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .doctor-report-controls {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .doctor-report-controls .doctor-primary-button {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+
+  .doctor-report-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .doctor-patient-tabs {
+    gap: 4px;
+  }
+
+  .doctor-patient-tabs button {
+    gap: 6px;
+    padding: 0 7px;
+    font-size: 10px;
+  }
+
+  .doctor-report-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .doctor-report-controls .doctor-primary-button {
+    grid-column: auto;
+  }
+
+  .doctor-report-stats article {
+    padding: 14px 11px;
+  }
+
+  .doctor-report-stats article strong {
+    font-size: 18px;
+  }
+
+  .doctor-pagination {
+    align-items: flex-start;
+  }
+
+  .doctor-pagination > span {
+    max-width: 65%;
+    line-height: 1.6;
+  }
+}
